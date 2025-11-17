@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trival Quiz</title>
+  <link rel="stylesheet" href="quiz.css" />
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <!-- First Page -->
+  <div class="first active" id="first-screen">
+    <div class="container-top">
+      <h3>LUNGU HILLS</h3>
+      <div class="newP">
+        <p id="top">School</p>
+        <p id="top">Level</p>
+        <p id="top">Library</p>
+      </div>
+      <div class="right-top">
+        <button id="quote">Get a quote</button>
+        <button id="enter-btn">Enter Code</button>
+        <div id="signup">Sign up</div>
+      </div>
+    </div>
+
+    <div class="lead">
+      <h2 id="title1">LUNGU HILLS</h2>
+      <h1 id="title2">BRAIN TEASER</h1>
+    </div>
+    <p id="scope1">
+      LUNGU HILLS BRAIN TEASER Get ready to stretch your mind and test your thinking skills with the Lungu Hills Brain Teaser! It’s not just a game; it’s an exciting challenge designed to boost your reasoning, speed, and creativity. Dive into fun quizzes, clever riddles, and thought-provoking questions that keep you learning while having fun. Explore a mix of topics; from logic and general knowledge to science, history, and entertainment. Each question sharpens your wits and helps you think faster and smarter. Race against time; compete with friends; and track your score as you climb the leaderboard. Every round brings a new challenge; a fresh surprise; and a chance to prove how quick your mind really is. Are you ready for the Lungu Hills Brain Teaser? Think fast; play smart; and see how many questions you can conquer!
+    </p>
+    <div class="gen-btn">
+      <button id="challenge">Take the <br />Challenge!</button>
+      <button id="red">Read More</button>
+    </div>
+  </div>
+
+    <!-- Blog -->
+    <div class="blog" id="blog">
+      <h1>About Lungu Hills Brain Teaser</h1>
+      <p>LUNGU HILLS BRAIN TEASER Get ready to stretch your mind and test your thinking skills with the Lungu Hills Brain Teaser! It’s not just a game; it’s an exciting challenge designed to boost your reasoning, speed, and creativity. Dive into fun quizzes, clever riddles, and thought-provoking questions that keep you learning while having fun. Explore a mix of topics; from logic and general knowledge to science, history, and entertainment. Each question sharpens your wits and helps you think faster and smarter. Race against time; compete with friends; and track your score as you climb the leaderboard. Every round brings a new challenge; a fresh surprise; and a chance to prove how quick your mind really is. Are you ready for the Lungu Hills Brain Teaser? Think fast; play smart; and see how many questions you can conquer</p>
+      <div class="bac" id="bac">Back</div>
+    </div>
+
+  <!-- Second Page -->
+  <div class="second" id="option-screen">
+    <div class="container-top1">
+      <h3 id="lungu">LUNGU HILLS</h3>
+      <p>Try Quiz</p>
+    </div>
+
+    <div class="screen1" id="screen1">
+      <h1 id="cat">Select Your Preferred Category</h1>
+      <div class="category">
+        <button class="ass-btn" id="button1">
+          <img src="images/1.jpg" alt="Geography" />
+          <h3>Geography</h3>
+          <p>Challenge your knowledge about our planet.</p>
+        </button>
+        <button class="ass-btn" id="button2">
+          <img src="images/2.jpg" alt="Wars" />
+          <h3>History & Wars</h3>
+          <p>Test your memory of the past!</p>
+        </button>
+        <button class="ass-btn" id="button3">
+          <img src="images/3.jpg" alt="Science" />
+          <h3>Science & Elements</h3>
+          <p>How well do you know the elements?</p>
+        </button>
+
+      </div>
+          <button id="logout-btn">Log Out</button>
+ 
+    </div>
+  </div>
+
+  <!-- Third Page (Quiz Proper) -->
+  <div class="third" id="third">
+    <div class="quiz-contain">
+      <h2 id="question">Question goes here</h2>
+      <div class="quiz-info">
+        <p>Question <span id="current-question">1</span> of <span id="total-question">10</span></p>
+        <p>Score: <span id="current-score">0</span></p>
+      </div>
+      <div id="timer-display"></div>
+      <div class="answer-container" id="answer-container"></div>
+      <div class="progress">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+    </div>
+    <div id="terminate" class="terminate">
+      <p>Terminate quiz</p>
+    </div>
+  </div>
+
+  <!-- Results Page -->
+  <div id="result-screen" class="screen">
+    <div class="quiz-contain">
+    <h1>Quiz Finished</h1>
+    <div class="result-info">
+      <p id="your">Your score is: <span id="final-score"></span></p>
+      <p id="comment"></p>
+    </div>
+    <button id="restart-btn">Try Again</button>
+    <button id="end-during-quiz">End Quiz</button>
+  </div>
+  </div>
+  <script src="quiz.js"></script>
+ 
+</body>
+</html>
